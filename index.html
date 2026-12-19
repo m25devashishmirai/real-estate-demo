@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Aurelia Estates — an illustrative luxury real estate experience with conversational property matching.">
+<title>Aurelia Estates — Find your place in the extraordinary</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="home">
+<a class="brand" href="#home" aria-label="Aurelia Estates home"><span class="monogram">A</span><span>AURELIA<small>ESTATES</small></span></a>
+<nav id="navigation"><a href="#properties">Properties</a><a href="#finder">Smart finder</a><a href="#about">Our approach</a></nav>
+<div class="nav-actions"><button class="saved-nav" id="savedBtn" aria-label="View saved properties">♡ <span id="savedCount">0</span></button><button class="button dark small" id="contactBtn">Let's talk</button><button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+</header>
+<main>
+<section class="hero" aria-label="Discover properties">
+<div class="hero-content">
+<div class="eyebrow light"><span></span> EXCEPTIONAL HOMES · DUBAI</div>
+<h1>Discover a place<br> <em>to call yours.</em></h1>
+<p>Thoughtfully curated residences, from waterfront apartments to extraordinary private villas. Your next chapter begins here.</p>
+<div class="hero-actions"><a class="button cream" href="#properties">Explore properties</a><a class="text-link" href="#finder"><span class="spark">✧</span> Find my perfect home</a></div>
+</div>
+<div class="hero-caption"><span>THE AURELIA COLLECTION</span><strong>Space to live beautifully.</strong></div>
+</section>
+<section class="search-wrap" aria-label="Filter listings">
+<form class="search-bar" id="searchForm">
+<div class="search-item"><label for="location">LOCATION</label><select id="location"><option value="">All Dubai</option><option>Dubai Marina</option><option>Palm Jumeirah</option><option>Downtown Dubai</option><option>Dubai Hills</option><option>Business Bay</option></select></div>
+<div class="search-item"><label for="type">PROPERTY TYPE</label><select id="type"><option value="">All property types</option><option>Apartment</option><option>Villa</option><option>Penthouse</option><option>Townhouse</option></select></div>
+<div class="search-item"><label for="budget">PRICE RANGE</label><select id="budget"><option value="">Any budget</option><option value="1500000">Up to AED 1.5M</option><option value="2500000">Up to AED 2.5M</option><option value="4000000">Up to AED 4M</option><option value="6000000">Up to AED 6M</option><option value="10000000">Up to AED 10M</option></select></div>
+<button class="button dark search-button" type="submit"><span aria-hidden="true">⌕</span> Search homes</button>
+</form>
+</section>
+<section class="properties section" id="properties">
+<div class="section-heading"><div><div class="eyebrow"><span></span> THE COLLECTION</div><h2>Homes worth discovering.</h2><p>Explore a selection of exceptional homes in Dubai's most coveted neighbourhoods.</p></div><button class="outline" id="clearBtn">View all properties</button></div>
+<div class="filter-row"><div class="tabs" id="tabs"><button class="active" data-type="">All homes</button><button data-type="Villa">Villas</button><button data-type="Apartment">Apartments</button><button data-type="Penthouse">Penthouses</button><button data-type="Townhouse">Townhouses</button></div><div class="sort"><span id="count">6 properties</span><select id="sort" aria-label="Sort properties"><option value="featured">Recommended</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div>
+<div class="property-grid" id="propertyGrid" aria-live="polite"></div>
+<p class="disclaimer">Illustrative listings and prices for demonstration only. Imagery does not represent actual properties for sale.</p>
+</section>
+<section class="finder section" id="finder">
+<div class="finder-intro"><div class="eyebrow light"><span></span> YOUR PERSONAL PROPERTY FINDER</div><h2>Find a home that<br><em>fits your life.</em></h2><p>Describe the home you're looking for in your own words. Our smart finder narrows the collection based on your priorities.</p><div class="finder-features"><div>✓ &nbsp;Budget and neighbourhood matching</div><div>✓ &nbsp;Personalised property suggestions</div><div>✓ &nbsp;Instant shortlist, no sign-up needed</div></div><small class="muted-light">Interactive demo · matches sample inventory locally.</small></div>
+<div class="chat-card"><div class="chat-header"><div class="ai-orb">✧</div><div><strong>Aurelia concierge</strong><small>Property matching assistant</small></div><button id="resetChat" class="icon-btn" title="Reset conversation" aria-label="Reset conversation">↺</button></div><div class="messages" id="messages" aria-live="polite"><div class="message bot">Welcome to Aurelia. Tell me about your ideal home — a location, budget, number of bedrooms, or the lifestyle you want.</div></div><div class="prompts" id="prompts"><button>2 bedrooms in Dubai Marina under 2.5M</button><button>Villa with a private pool under 6M</button><button>Downtown penthouse</button></div><form class="chat-input" id="chatForm"><input id="chatText" placeholder="Describe your ideal home..." aria-label="Describe your ideal home" required maxlength="300"><button type="submit" class="button dark" aria-label="Send message">Send</button></form></div>
+</section>
+<section class="approach section" id="about"><div class="approach-img"><img src="assets/marina.jpg" alt="Illustrative Dubai waterfront skyline" loading="lazy"></div><div class="approach-text"><div class="eyebrow"><span></span> BEYOND THE LISTING</div><h2>Real estate,<br><em>made personal.</em></h2><p>A great home is more than its address. We bring intelligent search and thoughtful guidance together, making it easier to explore the places that fit your lifestyle.</p><div class="steps"><div><span>01</span><div><strong>Discover your options</strong><small>Explore your favourite neighbourhoods and compare homes.</small></div></div><div><span>02</span><div><strong>Save your shortlist</strong><small>Keep the properties that stand out in one place.</small></div></div><div><span>03</span><div><strong>Arrange a viewing</strong><small>Share your requirements and a preferred appointment date.</small></div></div></div><button class="button dark" id="consultBtn">Request a consultation</button></div></section>
+</main>
+<footer><div><a class="brand footer-brand" href="#home"><span class="monogram">A</span><span>AURELIA<small>ESTATES</small></span></a><p>Find your place in the extraordinary.</p></div><div class="footer-links"><a href="#properties">Explore homes</a><a href="#finder">Smart finder</a><button id="demoInbox">Demo enquiries</button></div><div class="footer-note">Independent fictional concept for demonstration.<br>Property imagery: Unsplash. No live inventory or agency affiliation.</div></footer>
+<dialog id="detailDialog"><div class="dialog-shell"><button class="close" data-close="detailDialog" aria-label="Close property details">×</button><div id="detailBody"></div></div></dialog>
+<dialog id="enquiryDialog"><div class="dialog-shell enquiry"><button class="close" data-close="enquiryDialog" aria-label="Close enquiry">×</button><div class="eyebrow"><span></span> LET'S CONNECT</div><h2 id="enquiryTitle">Request a viewing</h2><p id="enquirySubtitle">Tell us a little about your plans.</p><form id="enquiryForm"><label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label><label>Email address<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label><label>Preferred appointment date<input name="date" type="date"></label><label>Anything else?<textarea name="message" rows="3" placeholder="Your requirements"></textarea></label><p class="disclaimer">Demo only: the enquiry is saved to this browser, not sent to an agency. Please use sample details.</p><button type="submit" class="button dark">Save demo enquiry</button></form><div id="success" hidden><div class="success-icon">✓</div><h3>Enquiry saved.</h3><p>Your sample request is available in the demo enquiry inbox. No message has been sent.</p><button class="button dark" data-close="enquiryDialog">Done</button></div></div></dialog>
+<dialog id="savedDialog"><div class="dialog-shell enquiry"><button class="close" data-close="savedDialog" aria-label="Close saved properties">×</button><div class="eyebrow"><span></span> YOUR SHORTLIST</div><h2>Saved homes</h2><div id="savedList"></div></div></dialog>
+<dialog id="inboxDialog"><div class="dialog-shell enquiry"><button class="close" data-close="inboxDialog" aria-label="Close demo inbox">×</button><h2>Demo enquiries</h2><p>Sample enquiries saved in this browser only.</p><div id="inboxList"></div><button class="outline" id="clearInbox">Clear sample enquiries</button></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
